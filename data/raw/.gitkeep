@@ -1,0 +1,3 @@
+# Place raw LendingClub CSV file here
+# Download from: https://www.kaggle.com/datasets/wordsforthewise/lending-club
+# This folder is gitignored - data files are too large for version control
